@@ -1,0 +1,8 @@
+# Python packages needed to run notebooks/chinook_eda.ipynb
+# (tested with Python 3.12; NumPy 2.0+ is required because the notebook uses np.trapezoid)
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+jupyterlab>=4.0

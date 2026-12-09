@@ -1,0 +1,60 @@
+﻿customer_id,customer_name,country,city,support_rep,first_purchase_date,last_purchase_date,orders,units,total_spend,avg_order_value,recency_days,avg_days_between_orders,overdue_ratio,genres_bought,artists_bought,value_tier,engagement_status,segment
+1,Luís Gonçalves,Brazil,São José dos Campos,Jane Peacock,2017-01-26,2020-07-24,13,110,108.9,8.38,159,106.3,1.5,10,44,High,Slowing,Slowing
+2,Leonie Köhler,Germany,Stuttgart,Steve Johnson,2017-05-09,2020-11-21,11,83,82.17,7.47,39,129.2,0.3,14,47,Mid,On track,Steady Core
+3,François Tremblay,Canada,Montréal,Jane Peacock,2017-02-21,2020-05-16,9,101,99.99,11.11,228,147.5,1.55,8,31,High,Slowing,Slowing
+4,Bjørn Hansen,Norway,Oslo,Margaret Park,2017-02-10,2020-02-04,9,73,72.27,8.03,330,136.1,2.42,9,27,Mid,Overdue,At Risk
+5,František Wichterlová,Czech Republic,Prague,Margaret Park,2017-05-29,2020-11-12,18,146,144.54,8.03,48,74.3,0.65,13,52,High,On track,Champions
+6,Helena Holý,Czech Republic,Prague,Steve Johnson,2017-08-31,2020-10-23,12,130,128.7,10.72,68,104.5,0.65,11,54,High,On track,Champions
+7,Astrid Gruber,Austria,Vienne,Steve Johnson,2017-09-23,2020-08-26,9,70,69.3,7.7,126,133.5,0.94,8,31,Mid,On track,Steady Core
+8,Daan Peeters,Belgium,Brussels,Margaret Park,2017-07-22,2019-09-21,7,61,60.39,8.63,466,131.8,3.54,10,37,Low,Overdue,At Risk
+9,Kara Nielsen,Denmark,Copenhagen,Margaret Park,2017-02-07,2020-01-29,10,38,37.62,3.76,336,120.7,2.78,6,25,Low,Overdue,At Risk
+10,Eduardo Martins,Brazil,São Paulo,Margaret Park,2017-02-06,2020-06-25,12,61,60.39,5.03,188,112.3,1.67,9,30,Low,Slowing,Slowing
+11,Alexandre Rocha,Brazil,São Paulo,Steve Johnson,2017-10-25,2020-06-24,10,70,69.3,6.93,189,108.1,1.75,8,32,Mid,Slowing,Slowing
+12,Roberto Almeida,Brazil,Rio de Janeiro,Jane Peacock,2017-02-17,2020-11-23,11,83,82.17,7.47,37,137.5,0.27,8,34,Mid,On track,Steady Core
+13,Fernanda Ramos,Brazil,Brasília,Margaret Park,2017-05-18,2020-11-28,15,108,106.92,7.13,32,92.1,0.35,12,49,High,On track,Champions
+14,Mark Philips,Canada,Edmonton,Steve Johnson,2017-10-22,2020-12-20,10,30,29.7,2.97,10,128.3,0.08,9,25,Low,On track,Low-Value Active
+15,Jennifer Peterson,Canada,Vancouver,Jane Peacock,2017-04-24,2020-12-18,9,67,66.33,7.37,12,166.8,0.07,6,33,Mid,On track,Steady Core
+16,Frank Harris,USA,Mountain View,Margaret Park,2017-04-29,2020-11-20,8,75,74.25,9.28,40,185.9,0.22,8,30,Mid,On track,Steady Core
+17,Jack Smith,USA,Redmond,Steve Johnson,2017-07-23,2020-09-11,12,99,98.01,8.17,110,104.2,1.06,12,46,High,Slowing,Slowing
+18,Michelle Brooks,USA,New York,Jane Peacock,2017-01-03,2020-03-05,8,80,79.2,9.9,300,165.3,1.81,12,40,Mid,Slowing,Slowing
+19,Tim Goyer,USA,Cupertino,Jane Peacock,2017-03-18,2020-04-14,9,55,54.45,6.05,260,140.4,1.85,10,33,Low,Slowing,Slowing
+20,Dan Miller,USA,Mountain View,Margaret Park,2017-01-28,2020-12-29,12,96,95.04,7.92,1,130.1,0.01,9,37,Mid,On track,Steady Core
+21,Kathy Chase,USA,Reno,Steve Johnson,2017-03-20,2020-12-09,11,92,91.08,8.28,21,136.0,0.15,10,35,Mid,On track,Steady Core
+22,Heather Leacock,USA,Orlando,Margaret Park,2017-03-19,2020-10-30,12,93,92.07,7.67,61,120.1,0.51,13,38,Mid,On track,Steady Core
+23,John Gordon,USA,Boston,Margaret Park,2017-11-03,2020-11-27,10,67,66.33,6.63,33,124.4,0.27,12,45,Mid,On track,Steady Core
+24,Frank Ralston,USA,Chicago,Jane Peacock,2017-02-02,2020-10-25,8,72,71.28,8.91,66,194.4,0.34,8,38,Mid,On track,Steady Core
+25,Victor Stevens,USA,Madison,Steve Johnson,2017-01-23,2020-10-21,10,77,76.23,7.62,70,151.9,0.46,6,24,Mid,On track,Steady Core
+26,Richard Cunningham,USA,Fort Worth,Margaret Park,2017-04-13,2020-12-10,12,87,86.13,7.18,20,121.5,0.16,10,43,Mid,On track,Steady Core
+27,Patrick Gray,USA,Tucson,Margaret Park,2017-01-07,2020-10-16,9,85,84.15,9.35,75,172.3,0.44,9,39,Mid,On track,Steady Core
+28,Julia Barnett,USA,Salt Lake City,Steve Johnson,2017-09-10,2020-10-20,10,73,72.27,7.23,71,126.2,0.56,12,37,Mid,On track,Steady Core
+29,Robert Brown,Canada,Toronto,Jane Peacock,2017-09-19,2020-12-08,4,41,40.59,10.15,22,392.0,0.06,5,17,Low,On track,Low-Value Active
+30,Edward Francis,Canada,Ottawa,Jane Peacock,2017-01-03,2020-10-31,13,92,91.08,7.01,60,116.4,0.52,13,53,Mid,On track,Steady Core
+31,Martha Silk,Canada,Halifax,Steve Johnson,2017-01-10,2020-11-24,11,63,62.37,5.67,36,141.4,0.25,8,29,Low,On track,Low-Value Active
+32,Aaron Mitchell,Canada,Winnipeg,Margaret Park,2017-07-02,2020-10-26,8,71,70.29,8.79,65,173.1,0.38,9,34,Mid,On track,Steady Core
+33,Ellie Sullivan,Canada,Yellowknife,Jane Peacock,2017-02-23,2020-12-27,12,76,75.24,6.27,3,127.5,0.02,11,42,Mid,On track,Steady Core
+34,João Fernandes,Portugal,Lisbon,Margaret Park,2017-02-25,2020-10-13,13,104,102.96,7.92,78,110.5,0.71,10,40,High,On track,Champions
+35,Madalena Sampaio,Portugal,Porto,Margaret Park,2017-01-22,2020-12-17,16,83,82.17,5.14,13,95.0,0.14,13,49,Mid,On track,Steady Core
+36,Hannah Schneider,Germany,Berlin,Steve Johnson,2017-03-24,2020-04-07,11,86,85.14,7.74,267,111.0,2.41,10,42,Mid,Overdue,At Risk
+37,Fynn Zimmermann,Germany,Frankfurt,Jane Peacock,2017-03-13,2020-09-27,10,95,94.05,9.4,94,143.8,0.65,6,19,Mid,On track,Steady Core
+38,Niklas Schröder,Germany,Berlin,Jane Peacock,2017-01-20,2020-04-22,9,74,73.26,8.14,252,148.5,1.7,12,40,Mid,Slowing,Slowing
+39,Camille Bernard,France,Paris,Margaret Park,2017-02-11,2020-04-11,9,80,79.2,8.8,263,144.4,1.82,11,43,Mid,Slowing,Slowing
+40,Dominique Lefebvre,France,Paris,Margaret Park,2017-01-05,2020-10-31,9,73,72.27,8.03,60,174.4,0.34,8,27,Mid,On track,Steady Core
+41,Marc Dubois,France,Lyon,Steve Johnson,2018-01-09,2020-11-12,9,65,64.35,7.15,48,129.8,0.37,12,38,Low,On track,Low-Value Active
+42,Wyatt Girard,France,Bordeaux,Jane Peacock,2017-01-21,2020-11-27,11,101,99.99,9.09,33,140.6,0.23,12,43,High,On track,Champions
+43,Isabelle Mercier,France,Dijon,Jane Peacock,2017-02-06,2020-05-02,12,74,73.26,6.11,242,107.4,2.25,10,42,Mid,Overdue,At Risk
+44,Terhi Hämäläinen,Finland,Helsinki,Jane Peacock,2017-01-25,2020-12-08,11,80,79.2,7.2,22,141.3,0.16,13,43,Mid,On track,Steady Core
+45,Ladislav Kovács,Hungary,Budapest,Jane Peacock,2017-02-17,2020-10-19,10,79,78.21,7.82,72,148.9,0.48,11,40,Mid,On track,Steady Core
+46,Hugh O'Reilly,Ireland,Dublin,Jane Peacock,2017-02-18,2020-12-12,13,116,114.84,8.83,18,116.1,0.16,12,42,High,On track,Champions
+47,Lucas Mancini,Italy,Rome,Steve Johnson,2017-04-26,2020-10-06,9,51,50.49,5.61,85,157.4,0.54,10,24,Low,On track,Low-Value Active
+48,Johannes Van der Berg,Netherlands,Amsterdam,Steve Johnson,2017-06-15,2020-04-27,10,66,65.34,6.53,247,116.3,2.12,11,39,Low,Overdue,At Risk
+49,Stanisław Wójcik,Poland,Warsaw,Margaret Park,2017-01-12,2020-12-20,10,77,76.23,7.62,10,159.8,0.06,9,42,Mid,On track,Steady Core
+50,Enrique Muñoz,Spain,Madrid,Steve Johnson,2017-03-17,2020-06-10,11,99,98.01,8.91,203,118.1,1.72,11,49,High,Slowing,Slowing
+51,Joakim Johansson,Sweden,Stockholm,Steve Johnson,2017-02-27,2020-11-17,10,76,75.24,7.52,43,151.0,0.28,9,29,Mid,On track,Steady Core
+52,Emma Jones,United Kingdom,London,Jane Peacock,2017-04-25,2020-12-27,8,69,68.31,8.54,3,191.7,0.02,7,28,Mid,On track,Steady Core
+53,Phil Hughes,United Kingdom,London,Jane Peacock,2017-02-09,2020-12-30,11,99,98.01,8.91,0,142.0,0.0,8,29,High,On track,Champions
+54,Steve Murray,United Kingdom,Edinburgh ,Steve Johnson,2017-08-19,2020-03-25,9,80,79.2,8.8,280,118.6,2.36,11,36,Mid,Overdue,At Risk
+55,Mark Taylor,Australia,Sidney,Margaret Park,2017-02-15,2020-12-21,10,82,81.18,8.12,9,156.1,0.06,11,35,Mid,On track,Steady Core
+56,Diego Gutiérrez,Argentina,Buenos Aires,Margaret Park,2018-04-19,2020-07-05,5,40,39.6,7.92,178,202.0,0.88,10,23,Low,On track,Low-Value Active
+57,Luis Rojas,Chile,Santiago,Steve Johnson,2017-03-25,2020-06-09,13,98,97.02,7.46,204,97.7,2.09,11,49,Mid,Overdue,At Risk
+58,Manoj Pareek,India,Delhi,Jane Peacock,2017-02-21,2020-07-15,13,113,111.87,8.61,168,103.3,1.63,10,44,High,Slowing,Slowing
+59,Puja Srivastava,India,Bangalore,Jane Peacock,2017-01-13,2020-12-19,8,72,71.28,8.91,11,205.1,0.05,8,43,Mid,On track,Steady Core
