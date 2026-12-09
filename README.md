@@ -86,7 +86,7 @@ chinook-music-store-analytics/
 ## How to reproduce
 
 ```bash
-git clone https://github.com/[your-username]/chinook-music-store-analytics.git
+git clone https://github.com/ddkhoan/chinook-music-store-analytics.git
 cd chinook-music-store-analytics
 
 python -m venv .venv
@@ -105,7 +105,7 @@ jupyter lab
 The Chinook sample database models a digital music store: **59 customers, 614 invoices, 4,757 invoice lines and 3,503 tracks** across 11 tables, with sales from 2017-01-03 to 2020-12-30.
 
 - Chinook was created by Luis Rocha: <https://github.com/lerocha/chinook-database> (MIT licence).
-- Source of the SQLite copy used here: [add the link where you downloaded `chinook.db`].
+- Source of the SQLite copy used here: <https://www.kaggle.com/datasets/samaxtech/chinook-music-store-data>
 - The exported CSVs contain no emails, phone numbers or addresses. The customers are fictional sample data.
 
 ## Limitations
@@ -117,4 +117,4 @@ The Chinook sample database models a digital music store: **59 customers, 614 in
 
 ## Author
 
-**[Your Name]** · [LinkedIn profile URL] · [Email or portfolio link]
+**Khoa Nguyen** · <https://www.linkedin.com/in/khoa-nguyen-38076b365/> · nd.duykhoa@gmail.com
